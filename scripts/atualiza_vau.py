@@ -34,6 +34,7 @@ import shutil
 import statistics
 import subprocess
 import sys
+import time
 import urllib.request
 from collections import OrderedDict
 
@@ -50,6 +51,7 @@ CATS = {"RU": "uni", "RM": "multi", "COM": "comercial",
         "GI": "galpao", "CP": "popular", "CHP": "conjunto"}
 ORDEM = ["uni", "multi", "comercial", "galpao", "popular", "conjunto"]
 TOLERANCIA = 0.005  # 0,5% de desvio em relação à variação do mês
+ESPERA_CONFERENCIA = 15  # segundos entre as tentativas de conferir o arquivo no ar
 
 
 class Abortar(Exception):
@@ -239,8 +241,10 @@ def main():
         sh(["curl", "-sS", "--netrc", "--ssl-reqd", "-T", VAU_JSON,
             f"ftp://{FTP_HOST}/vau.json"])
         ok = False
-        for _ in range(3):
-            cb = int(dt.datetime.now().timestamp())
+        for tentativa in range(3):
+            if tentativa:
+                time.sleep(ESPERA_CONFERENCIA)  # o servidor pode demorar a servir o arquivo novo
+            cb =int(dt.datetime.now().timestamp())
             try:
                 with urllib.request.urlopen(f"{URL_PUBLICA}?cb={cb}", timeout=60) as r:
                     ok = md5(r.read()) == md5(conteudo)
