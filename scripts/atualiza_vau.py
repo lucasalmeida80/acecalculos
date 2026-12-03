@@ -244,7 +244,7 @@ def main():
         for tentativa in range(3):
             if tentativa:
                 time.sleep(ESPERA_CONFERENCIA)  # o servidor pode demorar a servir o arquivo novo
-            cb =int(dt.datetime.now().timestamp())
+            cb = int(dt.datetime.now().timestamp())
             try:
                 with urllib.request.urlopen(f"{URL_PUBLICA}?cb={cb}", timeout=60) as r:
                     ok = md5(r.read()) == md5(conteudo)
