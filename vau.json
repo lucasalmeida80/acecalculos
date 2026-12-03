@@ -1,7 +1,39 @@
 {
-  "periodoAtual": "2026-11",
+  "periodoAtual": "2026-12",
   "nota": "Adicionar novo período no início de cada mês. Colunas: uni=Res.Unifamiliar, multi=Res.Multifamiliar, comercial=Comercial Salas/Lojas, galpao=Galpão Industrial, popular=Casa Popular, conjunto=Conj.Hab.Popular.",
   "periodos": {
+    "2026-12": {
+      "descricao": "Dezembro/2026",
+      "vau": {
+        "AC": { "uni": 4285.94, "multi": 3622.51, "comercial": 4011.64, "galpao": 1854.58, "popular": 2165.45, "conjunto": 2165.45 },
+        "AL": { "uni": 2584.64, "multi": 2227.44, "comercial": 2491.53, "galpao": 1163.77, "popular": 1376.48, "conjunto": 1376.48 },
+        "AM": { "uni": 4285.94, "multi": 3622.51, "comercial": 4011.64, "galpao": 1854.58, "popular": 2165.45, "conjunto": 2165.45 },
+        "AP": { "uni": 3411.90, "multi": 3013.38, "comercial": 3420.99, "galpao": 1626.19, "popular": 1921.86, "conjunto": 1921.86 },
+        "BA": { "uni": 2781.16, "multi": 2330.91, "comercial": 2669.62, "galpao": 1211.21, "popular": 1503.13, "conjunto": 1503.13 },
+        "CE": { "uni": 2908.07, "multi": 2525.34, "comercial": 2874.45, "galpao": 1361.74, "popular": 1713.26, "conjunto": 1713.26 },
+        "DF": { "uni": 2933.97, "multi": 2542.31, "comercial": 2909.42, "galpao": 1301.25, "popular": 1604.97, "conjunto": 1604.97 },
+        "ES": { "uni": 3438.37, "multi": 2925.30, "comercial": 3259.81, "galpao": 1477.17, "popular": 1936.34, "conjunto": 1936.34 },
+        "GO": { "uni": 2875.31, "multi": 2400.56, "comercial": 2732.90, "galpao": 1277.15, "popular": 1533.90, "conjunto": 1533.90 },
+        "MA": { "uni": 2372.88, "multi": 2269.73, "comercial": 2317.77, "galpao": 1105.99, "popular": 1326.13, "conjunto": 1326.13 },
+        "MG": { "uni": 3102.93, "multi": 2691.93, "comercial": 3022.47, "galpao": 1329.62, "popular": 1743.76, "conjunto": 1743.76 },
+        "MS": { "uni": 2276.16, "multi": 1906.51, "comercial": 2369.66, "galpao": 1068.21, "popular": 1305.97, "conjunto": 1305.97 },
+        "MT": { "uni": 4048.79, "multi": 3518.68, "comercial": 3998.42, "galpao": 1758.31, "popular": 2245.29, "conjunto": 2245.29 },
+        "PA": { "uni": 2947.42, "multi": 2574.73, "comercial": 2898.87, "galpao": 1370.86, "popular": 1672.47, "conjunto": 1672.47 },
+        "PB": { "uni": 2119.67, "multi": 1878.38, "comercial": 2111.45, "galpao": 970.44, "popular": 1147.12, "conjunto": 1147.12 },
+        "PE": { "uni": 2828.26, "multi": 2365.28, "comercial": 2684.28, "galpao": 1228.40, "popular": 1569.13, "conjunto": 1569.13 },
+        "PI": { "uni": 2372.88, "multi": 2046.40, "comercial": 2317.77, "galpao": 1105.99, "popular": 1326.13, "conjunto": 1326.13 },
+        "PR": { "uni": 3374.53, "multi": 2874.32, "comercial": 3286.75, "galpao": 1473.17, "popular": 1846.19, "conjunto": 1846.19 },
+        "RJ": { "uni": 3133.12, "multi": 2697.21, "comercial": 3067.81, "galpao": 1392.98, "popular": 1749.65, "conjunto": 1749.65 },
+        "RN": { "uni": 2678.56, "multi": 2299.63, "comercial": 2559.05, "galpao": 1230.25, "popular": 1546.73, "conjunto": 1546.73 },
+        "RO": { "uni": 2989.07, "multi": 2719.95, "comercial": 3076.28, "galpao": 1371.62, "popular": 1757.02, "conjunto": 1757.02 },
+        "RR": { "uni": 3720.45, "multi": 3188.74, "comercial": 3632.93, "galpao": 1741.41, "popular": 1933.17, "conjunto": 1933.17 },
+        "RS": { "uni": 3502.92, "multi": 3101.13, "comercial": 3677.52, "galpao": 1426.97, "popular": 1873.86, "conjunto": 1873.86 },
+        "SC": { "uni": 3534.23, "multi": 2998.92, "comercial": 3446.01, "galpao": 1594.12, "popular": 2015.54, "conjunto": 2015.54 },
+        "SE": { "uni": 2574.82, "multi": 2332.32, "comercial": 2612.15, "galpao": 1201.02, "popular": 1411.00, "conjunto": 1411.00 },
+        "SP": { "uni": 2733.22, "multi": 2383.86, "comercial": 2713.72, "galpao": 1278.49, "popular": 1532.81, "conjunto": 1532.81 },
+        "TO": { "uni": 2875.31, "multi": 2400.56, "comercial": 2732.90, "galpao": 1277.15, "popular": 1533.90, "conjunto": 1533.90 }
+      }
+    },
     "2026-11": {
       "descricao": "Novembro/2026",
       "vau": {
